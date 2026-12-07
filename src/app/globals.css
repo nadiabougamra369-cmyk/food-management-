@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--font-fraunces), "Iowan Old Style", Georgia, "Times New Roman", serif;
+
+  --color-forest-950: #0a2319;
+  --color-forest-900: #0f3024;
+  --color-forest-800: #163f30;
+  --color-forest-700: #1e5140;
+  --color-forest-600: #2a6952;
+  --color-forest-500: #3f8567;
+
+  --color-ivory: #f6f2e9;
+  --color-paper: #fffcf6;
+  --color-ink: #1d221e;
+  --color-ink-soft: #47514a;
+  --color-muted: #6f786f;
+  --color-line: #e5dfd2;
+  --color-line-strong: #cfc8b8;
+
+  --color-sage-50: #f3f5f0;
+  --color-sage-100: #e9ede3;
+  --color-sage-200: #d8dfcf;
+  --color-sage-300: #bcc6b1;
+
+  --color-amber-warn: #986a1d;
+  --color-amber-soft: #f6ecd7;
+  --color-danger: #9f3a2f;
+  --color-danger-soft: #f6e4e0;
+  --color-ok: #2e6a4e;
+
+  --shadow-card: 0 1px 2px rgba(23, 32, 26, 0.04), 0 8px 24px -18px rgba(23, 32, 26, 0.35);
+}
+
+@layer base {
+  body {
+    @apply bg-ivory text-ink font-sans antialiased;
+  }
+
+  ::selection {
+    background: var(--color-sage-200);
+  }
+
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+}
+
+.recharts-wrapper:focus,
+.recharts-surface:focus {
+  outline: none;
+}
